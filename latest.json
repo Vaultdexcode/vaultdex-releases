@@ -1,6 +1,6 @@
 {
-  "versionCode": 71,
-  "versionName": "7.1",
-  "changelog": "Fix deteksi Orbot (Tor) & Telegram (Android 11+), CCTV DIY default YouTube Pemkot, sinkronisasi label V7.1 di Splash/Home/Profile, dan perbaikan cek versi In-App Updater.",
-  "apkUrl": "https://github.com/Vaultdexcode/vaultdex-releases/releases/download/v7.1/Vaultdex-7.1.apk"
+  "versionCode": 72,
+  "versionName": "7.2",
+  "apkUrl": "https://github.com/Vaultdexcode/vaultdex-releases/releases/download/v7.2/Vaultdex-7.2.apk",
+  "changelog": "V7.2: Backup V6 + Export/Import/QR Vault & 2FA, konfirmasi hapus, Dynamic Island & animasi transisi, Browser Shield + Anti-Redirect + Long-Press + Translate + Simple View, fix duplikat perangkat + Family Mati/Keluar, Maps tanpa jitter, CCTV Jogja fallback, 365 renungan offline + badge liturgi harian."
 }
