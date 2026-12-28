@@ -1,5 +1,7 @@
-"versionCode": 73,
-"versionName": "7.3",
-"apkUrl": "https://github.com/Vaultdexcode/vaultdex-releases/releases/download/v7.3/Vaultdex-7.3.apk",
-"sha256": "5d1b4cb3941950c329db27baad14da39e26575bef5ce39c3f14d06e5cef09686",
-"changelog": "V7.3 Mega-Polish: Default MacBook Pro 2021 wallpaper + Reset, Liquid Glass bottom navbar, Vault & Chat transparent backdrop, 100% ID/EN across all screens, NFC Wallet theme sync + Liquid Glass animated card + 16 brand gradients, hardened CSV/JSON/TXT password import, Speedtest & Service Status (Downdetector), Universal Downloader (Direct/WA Status/Torrent), 9-tile Quick Access, and fixed CCTV Kota Jogja WebView default."
+{
+  "versionCode": 73,
+  "versionName": "7.3",
+  "apkUrl": "https://github.com/Vaultdexcode/vaultdex-releases/releases/download/v7.3/Vaultdex-7.3.apk",
+  "sha256": "3d4e3348c665151bc10649285a0b1841ef9de5f387f4fb8d625a4e7b2e07030d",
+  "changelog": "V7.3 Mega-Polish: Embedded Seal engine (yt-dlp + ffmpeg 0.18.1) with MP4/MP3, quality picker, live progress & 1-tap yt-dlp update; WA Status direct auto-scan with inline thumbnails & in-app Photo/Video Preview before saving; Default MacBook Pro 2021 wallpaper + Reset, Liquid Glass bottom navbar, Vault & Chat transparent backdrop, 100% ID/EN across all screens, NFC Wallet theme sync + Liquid Glass animated card + 16 brand gradients, hardened CSV/JSON/TXT password import + Edit dialog, Speedtest & Service Status (fullscreen Downdetector), 9-tile Quick Access, and fixed CCTV Kota Jogja WebView default."
+}
