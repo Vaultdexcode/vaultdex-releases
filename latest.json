@@ -1,7 +1,7 @@
 {
-  "versionCode": 74,
-  "versionName": "7.4",
-  "apkUrl": "https://github.com/Vaultdexcode/vaultdex-releases/releases/download/v7.4/Vaultdex-7.4.apk",
-  "sha256": "8ffe8ad41b42be91540b04d2ccb813723f8e3b0faf6c3a709ba2b04d01940ef7",
-  "changelog": "V7.4: Live sync semua titik CCTV Kota Yogyakarta (~182+ kamera) + auto-focus preview di Live Location, full encrypted Cloud Backup semua modul shared_prefs (AES-256), perbaikan format download video yt-dlp, UI & stabilitas."
+  "versionCode": 75,
+  "versionName": "7.5",
+  "apkUrl": "https://github.com/Vaultdexcode/vaultdex-releases/releases/download/v7.5/Vaultdex-7.5.apk",
+  "sha256": "73ba63cbcb41ce9a00ecdd0fcf01c970313e878b3df1ca05c9e1aed159425c13",
+  "changelog": "V7.5: Splash & version sync, direct Jogja CCTV feed preview, Vault Delete All + biometric, clean 2FA QR scanner (no red laser + torch), Sign Out verification + auth animations, Terms & Privacy Agreement modal, LAN scan device count banner, dan fix Instagram downloader."
 }
