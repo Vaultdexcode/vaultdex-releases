@@ -1,7 +1,7 @@
 {
-  "versionCode": 73,
-  "versionName": "7.3",
-  "apkUrl": "https://github.com/Vaultdexcode/vaultdex-releases/releases/download/v7.3/Vaultdex-7.3.apk",
-  "sha256": "3d4e3348c665151bc10649285a0b1841ef9de5f387f4fb8d625a4e7b2e07030d",
-  "changelog": "V7.3 Mega-Polish: Embedded Seal engine (yt-dlp + ffmpeg 0.18.1) with MP4/MP3, quality picker, live progress & 1-tap yt-dlp update; WA Status direct auto-scan with inline thumbnails & in-app Photo/Video Preview before saving; Default MacBook Pro 2021 wallpaper + Reset, Liquid Glass bottom navbar, Vault & Chat transparent backdrop, 100% ID/EN across all screens, NFC Wallet theme sync + Liquid Glass animated card + 16 brand gradients, hardened CSV/JSON/TXT password import + Edit dialog, Speedtest & Service Status (fullscreen Downdetector), 9-tile Quick Access, and fixed CCTV Kota Jogja WebView default."
+  "versionCode": 74,
+  "versionName": "7.4",
+  "apkUrl": "https://github.com/Vaultdexcode/vaultdex-releases/releases/download/v7.4/Vaultdex-7.4.apk",
+  "sha256": "542daf8816cc45193c0f2e4ce26b4fae6f40361d4d03a8cc9debd2761a51382a",
+  "changelog": "V7.4: Embedded Seal (yt-dlp + ffmpeg 0.18.1) with warning filter, YT/Shorts fallback & Update yt-dlp banner; WA Status thumbnails & in-app Photo/Video Preview; Downdetector ad/redirect blocker & SSL warning fix; Hero energy Speedtest animations (Dr. Doom, Thor Odinforce, Wanda, America Chavez, Deep Blue); Home swipe carousel (Daily Reflection <-> Latin & St. Michael Prayer Card with Monstrance); Secret Notes Edit button; Family Room optional Passphrase, Clear Room & real auto-send interval; Live Location top-left countdown, Jogja CCTV ON/OFF toggle & My Location crosshair button; Full local AES-256-GCM Encrypted Backup (.vdxbackup)."
 }
