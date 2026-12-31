@@ -1,7 +1,7 @@
 {
-  "versionCode": 75,
-  "versionName": "7.5",
-  "apkUrl": "https://github.com/Vaultdexcode/vaultdex-releases/releases/download/v7.5/Vaultdex-7.5.apk",
-  "sha256": "73ba63cbcb41ce9a00ecdd0fcf01c970313e878b3df1ca05c9e1aed159425c13",
-  "changelog": "V7.5: Splash & version sync, direct Jogja CCTV feed preview, Vault Delete All + biometric, clean 2FA QR scanner (no red laser + torch), Sign Out verification + auth animations, Terms & Privacy Agreement modal, LAN scan device count banner, dan fix Instagram downloader."
+  "versionCode": 76,
+  "versionName": "7.6",
+  "apkUrl": "https://github.com/Vaultdexcode/vaultdex-releases/releases/download/v7.6/Vaultdex-7.6.apk",
+  "sha256": "de268721076626cbceed0bfaea210e1eed73f67a1201f121748836bcd45ef930",
+  "changelog": "V7.6: Added BMKG Earthquake Info (Latest + Shakemap, M 5.0+, Felt/MMI), Data Breach Check (XposedOrNot email check + HIBP k-Anonymity password check), fixed Jogja CCTV camera switching & real title sync in Live Location, and restored Universal Downloader button layout with Instagram /share/ redirect support."
 }
